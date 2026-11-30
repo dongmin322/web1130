@@ -1,1 +1,21 @@
-
+<Doctype html>
+  <head><title> 윈도우 제어 함수 활용 </title>
+  <script>
+    let timerID = null;
+    function startTimer() // 타이머 시작 함수
+    {
+      timerID = setTimeout("load('http://www.naver.com')", time);
+      document.getElemntById("link").title = "타이머 작동 시작..");
+    }
+    function cacelTimer()
+    {
+      if(timerID ! = null) clearTimeout(timerID);
+    }
+    function load() {window.loactopn=url;}
+  </script>
+  </head>
+  
+  <body>
+    <img id = "link" src = img1.png onmouseover="startTimer(500)"
+      onmouseout = "cancelTimer)">
+  </body>
